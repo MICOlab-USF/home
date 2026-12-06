@@ -4,9 +4,22 @@ title: "Publications"
 
 **Submitted**
 
-- Ruggles Howe, L., D'Amore, L., Lopez, C., Shankar, S., **Mars Brisbin, M.** (2025) B-vitamin requirements and phycosphere interactions for the HAB-forming dinoflagellate, *Pyrodinium bahamense* var. *bahamense*. *bioRxiv*. [link](https://www.biorxiv.org/content/10.64898/2025.12.19.695638v2).
+- Krinos, A.I., **Mars Brisbin, M.**, Costa, A., Shapiro, A.K., Follows, M.J., Freilich, M., Alexander, H. (2026) Nutrient response strategies drive coastal range shifts of phytoplankton taxa. *bioRxiv*. [link](https://www.biorxiv.org/content/10.64898/2026.01.13.699386v1). Accepted by *Limnology & Oceanography*!
 
-- Krinos, A.I., **Mars Brisbin, M.**, Costa, A., Shapiro, A.K., Follows, M.J., Freilich, M., Alexander, H. (2026) Nutrient response strategies drive coastal range shifts of phytoplankton taxa. *bioRxiv*. [link](https://www.biorxiv.org/content/10.64898/2026.01.13.699386v1).
+- Spence Meyer, A.C., Krinos, A.I., **Mars Brisbin, M.**, McIlvin, M.R., Lopez, P., Chmiel, R.J., Dick, K.A., Michael, S., Twining, B.S., Fitzsimmons, J.N., Hawco, N., Saito, M.A. (2026) Ocean basin-scale trends in nutrient stress reconstructed through metaproteomic biogeographies. Submitted to *Cell*.
+
+- Pollara, S.B., Roberts, M.E., Stevens-Green, R., LaRoche, J., Jabre, L., Rowland, E., McBride, C.E., Sipler, R.E., Clay, S., Devred, E., Amirian, M.M., Finkel, Z.V., Irwin, A.J., Young, J., **Mars Brisbin, M.**, Bertrand, E.M. (2026) Low proteomic investment in carbon fixation facilitates the success of *Phaeocystis* in the Labrador Sea. Submitted to *The ISME Journal*.
+
+- Spence Meyer, A.C., Krinos, A.I., **Mars Brisbin, M.**, McIlvin, M.R., Lopez, P., Chmiel, R.J., Saito, M.A. (2026) Latitudinal shifts in cobalamin metabolism across the Pacific Basin. Submitted to *Nature*.
+
+**2026**
+
+- Ruggles Howe, L., D'Amore, L., Lopez, C., Shankar, S., **Mars Brisbin, M.** (2025) B-vitamin requirements and phycosphere interactions for the HAB-forming dinoflagellate, *Pyrodinium bahamense* var. *bahamense*. *Harmful Algae*. [link](https://authors.elsevier.com/a/1oCU85aloFq-v6).
+
+- White, P.L., Lax, G., **Mars Brisbin, M.**, Krinos, A.I., Alexander, H., Spence, J.S., Cavaco, M.A., Noah, T., Roberts, M.E., Shyka-Brown, S., Kuluguqtuq, M., Audlaluk-Watsko, L., Kiguktak, M., Waterman, S., Hamilton, A.K., Didier, D., Bhatia, M.P., Bertrand, E.M. (2026) Molecular evidence of domoic acid production in the high Arctic Qikiqtaaluk Region of Inuit Nunangat. *Limnology and Oceanography Letters*. [link](https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.1002/lol2.70180).
+
+- Bertrand, E.M., Bannon, C.C., Helliwell, K.E., Kondo, Y., **Mars Brisbin, M.**, Tausch, A., Wienhausen, G. (2026) New views on cobalamin in marine microbial ecosystems. *Annual Review of Marine Science*. [link](https://www.annualreviews.org/content/journals/10.1146/annurev-marine-040224-030633).
+
 
 **2025**
 
