@@ -14,7 +14,7 @@ title: "Publications"
 
 **2026**
 
-- Ruggles Howe, L., D'Amore, L., Lopez, C., Shankar, S., **Mars Brisbin, M.** (2025) B-vitamin requirements and phycosphere interactions for the HAB-forming dinoflagellate, *Pyrodinium bahamense* var. *bahamense*. *Harmful Algae*. [link](https://authors.elsevier.com/a/1oCU85aloFq-v6).
+- Ruggles Howe, L., D'Amore, L., Lopez, C., Shankar, S., **Mars Brisbin, M.** (2026) B-vitamin requirements and phycosphere interactions for the HAB-forming dinoflagellate, *Pyrodinium bahamense* var. *bahamense*. *Harmful Algae*. [link](https://authors.elsevier.com/a/1oCU85aloFq-v6).
 
 - White, P.L., Lax, G., **Mars Brisbin, M.**, Krinos, A.I., Alexander, H., Spence, J.S., Cavaco, M.A., Noah, T., Roberts, M.E., Shyka-Brown, S., Kuluguqtuq, M., Audlaluk-Watsko, L., Kiguktak, M., Waterman, S., Hamilton, A.K., Didier, D., Bhatia, M.P., Bertrand, E.M. (2026) Molecular evidence of domoic acid production in the high Arctic Qikiqtaaluk Region of Inuit Nunangat. *Limnology and Oceanography Letters*. [link](https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.1002/lol2.70180).
 
@@ -25,7 +25,7 @@ title: "Publications"
 
 - Fussy, Z., Lampe, R., Arrigo, K., Barry, K., **Mars Brisbin, M.**, … Allen, A.E. (2025) Genome-resolved biogeography of Phaeocystales, cosmopolitan bloom-forming algae. *Nature Communications*. [link](https://www.nature.com/articles/s41467-025-63565-1).
 
--   Kell, R.M., Subhas, A.V., Schanke, N.L., Lees, L.E., Chmiel, R.J., Rao, D., **Mars Brisbin, M.**, Moran, D.M., McIlvin, M.R. Bolinesi, F., Mangoni, O., Casotti, R., Balestra, C., Horner, T.J., Dunbar, R.B., Allen, A.E., DiTullio, G.R., Saito, M.A. (2025) Zinc stimulation of phytoplankton in a low-carbon-dioxide, coastal Antarctic environment: evidence for the Zn hypothesis. *Biogeosciences*. [link](https://bg.copernicus.org/articles/22/5877/2025/).
+-   Kell, R.M., Subhas, A.V., Schanke, N.L., Lees, L.E., Chmiel, R.J., Rao, D., **Mars Brisbin, M.**, Moran, D.M., McIlvin, M.R., Bolinesi, F., Mangoni, O., Casotti, R., Balestra, C., Horner, T.J., Dunbar, R.B., Allen, A.E., DiTullio, G.R., Saito, M.A. (2025) Zinc stimulation of phytoplankton in a low-carbon-dioxide, coastal Antarctic environment: evidence for the Zn hypothesis. *Biogeosciences*. [link](https://bg.copernicus.org/articles/22/5877/2025/).
 
 - **Mars Brisbin, M.**, Acord, M., Davitt, R., Bent, S., Van Mooy, B.A.S., Flaum, E., Norlin, A., Turner, J., Krinos, A., Alexander, H., Saito, M. (2025) Exploring the Phaeosphere: Characterizing the microbiomes of Phaeocystis antarctica colonies from the coastal Southern Ocean and laboratory culture. *Journal of Phycology*. [link](https://onlinelibrary.wiley.com/doi/full/10.1111/jpy.70051). [**Full-text PDF available.**](https://drive.google.com/file/d/1aNpsTGO1u-y2bglaNi5LTHRQ7JA3eeKk/view?usp=sharing) 
 
@@ -47,34 +47,34 @@ title: "Publications"
 
 **2022**
 
--   **M. Mars Brisbin**, S. Mitarai, M.A. Saito, H. Alexander. (2022) Microbiomes of bloom-forming *Phaeocystis* algae are stable and consistently recruited, with both symbiotic and opportunistic modes. *ISME J*. [link](https://www.nature.com/articles/s41396-022-01263-2).
+-   **Mars Brisbin, M.**, Mitarai, S., Saito, M.A., Alexander, H. (2022) Microbiomes of bloom-forming *Phaeocystis* algae are stable and consistently recruited, with both symbiotic and opportunistic modes. *ISME J*. [link](https://www.nature.com/articles/s41396-022-01263-2).
 
--   L.R. Aoki, **M. Mars Brisbin**, A.G. Hounshell, D.W. Kincaid, E.I. Larson, B.J. Sansom, A.J. Shogren, R.S. Smith, J. Sullivan-Stack. (2022) Preparing aquatic research for an extreme future: Call for improved definitions and responsive, multidisciplinary approaches. *BioScience*. [link](https://academic.oup.com/bioscience/article/72/6/508/6573842).
+-   Aoki, L.R., **Mars Brisbin, M.**, Hounshell, A.G., Kincaid, D.W., Larson, E.I., Sansom, B.J., Shogren, A.J., Smith, R.S., Sullivan-Stack, J. (2022) Preparing aquatic research for an extreme future: Call for improved definitions and responsive, multidisciplinary approaches. *BioScience*. [link](https://academic.oup.com/bioscience/article/72/6/508/6573842).
 
 **2021**
 
--   C. Uwizeye\*, **M. Mars Brisbin**\*, B. Gallet, F. Chevalier, C. LeKieffre, N. L. Schieber, D. Falconet, D. Wangpraseurt, L. Schertel, H. Stryhanyuk, N. Musat, S. Mitarai, Y. Schwab, G. FInazzi, J. Decelle. (2021)Cytoklepty in the plankton: a host strategy to optimize the bioenergetic machinery of endosymbiotic algae. *PNAS*. [link](https://www.pnas.org/doi/full/10.1073/pnas.2025252118). \* Equal contributions (co-first authors)
+-   Uwizeye, C.\*, **Mars Brisbin, M.**\*, Gallet, B., Chevalier, F., LeKieffre, C., Schieber, N.L., Falconet, D., Wangpraseurt, D., Schertel, L., Stryhanyuk, H., Musat, N., Mitarai, S., Schwab, Y., Finazzi, G., Decelle, J. (2021) Cytoklepty in the plankton: a host strategy to optimize the bioenergetic machinery of endosymbiotic algae. *PNAS*. [link](https://www.pnas.org/doi/full/10.1073/pnas.2025252118). \* Equal contributions (co-first authors)
 
 **2020**
 
--   A. Ares\*, **M. Mars Brisbin**\*, K.N. Sato, J.P. Martín, Y. Iinuma, S. Mitarai. (2020) Extreme storms cause rapid but short‐lived shifts in nearshore subtropical bacterial communities. *Environmental Microbiology*. [link](https://ami-journals.onlinelibrary.wiley.com/doi/abs/10.1111/1462-2920.15178). \* Equal contributions (co-first authors)
+-   Ares, A.\*, **Mars Brisbin, M.**\*, Sato, K.N., Martín, J.P., Iinuma, Y., Mitarai, S. (2020) Extreme storms cause rapid but short‐lived shifts in nearshore subtropical bacterial communities. *Environmental Microbiology*. [link](https://ami-journals.onlinelibrary.wiley.com/doi/abs/10.1111/1462-2920.15178). \* Equal contributions (co-first authors)
 
--   **M. Mars Brisbin**, A.E. Conover, S. Mitarai. (2020) Influence of regional oceanography and hydrothermal activity on protis diversity and community structure in the Okinawa Trough. *Microbial Ecology*. [link](https://link.springer.com/article/10.1007/s00248-020-01583-w).
+-   **Mars Brisbin, M.**, Conover, A.E., Mitarai, S. (2020) Influence of regional oceanography and hydrothermal activity on protist diversity and community structure in the Okinawa Trough. *Microbial Ecology*. [link](https://link.springer.com/article/10.1007/s00248-020-01583-w).
 
--   **M. Mars Brisbin**, O.D. Brunner, M.M. Grossmann, S. Mitarai. (2020) Paired high‐throughput, in situ imaging and high‐throughput sequencing illuminate acantharian abundance and vertical distribution. *Limnology and Oceanography*. [link](https://aslopubs.onlinelibrary.wiley.com/doi/full/10.1002/lno.11567).
+-   **Mars Brisbin, M.**, Brunner, O.D., Grossmann, M.M., Mitarai, S. (2020) Paired high‐throughput, in situ imaging and high‐throughput sequencing illuminate acantharian abundance and vertical distribution. *Limnology and Oceanography*. [link](https://aslopubs.onlinelibrary.wiley.com/doi/full/10.1002/lno.11567).
 
--   J. Arora, **M. Mars Brisbin**, A.S. Mikheyev. (2020) Effects of microbial evolution dominate those of experimental host-mediated indirect selection. *PeerJ*. [link](https://peerj.com/articles/9350/).
+-   Arora, J., **Mars Brisbin, M.**, Mikheyev, A.S. (2020) Effects of microbial evolution dominate those of experimental host-mediated indirect selection. *PeerJ*. [link](https://peerj.com/articles/9350/).
 
--   D.W. Kincaid, W.S. Beck, J.E. Brandt, **M. Mars Brisbin**, K.J. Farrell, K.L. Hondula, E.I. Larson, A.J. Shogren. (2020) Wikipedia can help resolve information inequality in the aquatic sciences. *Limnology and Oceanography Letters*. [link](https://aslopubs.onlinelibrary.wiley.com/doi/pdf/10.1002/lol2.10168).
+-   Kincaid, D.W., Beck, W.S., Brandt, J.E., **Mars Brisbin, M.**, Farrell, K.J., Hondula, K.L., Larson, E.I., Shogren, A.J. (2020) Wikipedia can help resolve information inequality in the aquatic sciences. *Limnology and Oceanography Letters*. [link](https://aslopubs.onlinelibrary.wiley.com/doi/pdf/10.1002/lol2.10168).
 
 **2019**
 
--   **M. Mars Brisbin**, S. Mitarai. (2019) Differential Gene Expression Supports a Resource‐Intensive, Defensive Role for Colony Production in the Bloom‐Forming Haptophyte, *Phaeocystis globosa*. *Journal of Eukaryotic Microbiology*. [link](https://onlinelibrary.wiley.com/doi/full/10.1111/jeu.12727).
+-   **Mars Brisbin, M.**, Mitarai, S. (2019) Differential Gene Expression Supports a Resource‐Intensive, Defensive Role for Colony Production in the Bloom‐Forming Haptophyte, *Phaeocystis globosa*. *Journal of Eukaryotic Microbiology*. [link](https://onlinelibrary.wiley.com/doi/full/10.1111/jeu.12727).
 
 **2018**
 
--   **M. Mars Brisbin**, L.Y. Mesrop, M.M. Grossmann, S. Mitarai. (2018) Intra-host symbiont diversity and extended symbiont maintenance in photosymbiotic Acantharea (clade F). *Frontiers in Microbiology*. [link](https://www.frontiersin.org/articles/10.3389/fmicb.2018.01998/full).
+-   **Mars Brisbin, M.**, Mesrop, L.Y., Grossmann, M.M., Mitarai, S. (2018) Intra-host symbiont diversity and extended symbiont maintenance in photosymbiotic Acantharea (clade F). *Frontiers in Microbiology*. [link](https://www.frontiersin.org/articles/10.3389/fmicb.2018.01998/full).
 
 **2015**
 
--   **M. Mars Brisbin**, A.E. McElroy, E.P. Espinosa, B. Allam. (2015) Antimicrobial activity in the cuticle of the American lobster, *Homarus americanus*. *Fish & Shellfish Immunology*. [link](https://www.sciencedirect.com/science/article/abs/pii/S1050464815001084).
+-   **Mars Brisbin, M.**, McElroy, A.E., Espinosa, E.P., Allam, B. (2015) Antimicrobial activity in the cuticle of the American lobster, *Homarus americanus*. *Fish & Shellfish Immunology*. [link](https://www.sciencedirect.com/science/article/abs/pii/S1050464815001084).
